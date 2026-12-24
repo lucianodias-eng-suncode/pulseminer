@@ -1,10 +1,12 @@
 # PulseMiner
 
+**Documents, English · Português · Français:** [Project brief](pulseminer-dec-2026.pdf) · [User manual](docs/pulseminer-manual-dec-2026.pdf) · [Quick guide](docs/pulseminer-quick-guide-dec-2026.pdf)
+
 **Audit a CSV or JSONL file, mask personal data and catch dataset drift on your own machine. Python standard library only.**
 
 [![CI](https://github.com/lucianodias-eng-suncode/pulseminer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lucianodias-eng-suncode/pulseminer/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-> **MVP kit:** [download the zip](https://github.com/lucianodias-eng-suncode/pulseminer/releases/latest/download/pulseminer.zip) · **[User guide](docs/USER-GUIDE.md)** · [Repository brief (PDF)](pulseminer-dec-2026.pdf)
+> **MVP kit:** [download the zip](https://github.com/lucianodias-eng-suncode/pulseminer/releases/latest/download/pulseminer.zip) · **[User guide](docs/USER-GUIDE.md)**
 
 ## Overview
 
